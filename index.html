@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Seller's Playbook | Sedeno Team</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FDFBF7;
+            color: #2C2C2C;
+        }
+        ::selection {
+            background-color: #3B8697;
+            color: white;
+        }
+        .hidden {
+            display: none !important;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <!-- Navigation / Header -->
+    <header class="w-full px-6 py-6 md:px-12 max-w-7xl mx-auto flex justify-between items-center z-10">
+        <div class="flex items-center gap-3">
+            <img 
+                src="https://drive.google.com/thumbnail?id=1COJxvjqUCWUhMP5gGO9556onv-WxN2PW&sz=w1000" 
+                alt="Sedeno Team Logo" 
+                class="h-14 w-auto object-contain"
+                onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            >
+            <!-- Text fallback (hidden by default, shows if image fails) -->
+            <div class="hidden items-center gap-2 font-bold text-xl tracking-tight text-[#0D4F64]">
+                <i data-lucide="home" class="w-6 h-6 text-[#3B8697]"></i>
+                <span>SEDENO TEAM</span>
+            </div>
+        </div>
+        <div class="text-sm font-medium text-[#7A7061] hidden md:block border-l-2 border-[#E5F0F2] pl-4">
+            eXp Realty RB-21841
+        </div>
+    </header>
+
+    <!-- LANDING VIEW -->
+    <main id="landing-view" class="flex-1 w-full max-w-7xl mx-auto px-6 md:px-12 pb-20 flex flex-col lg:flex-row gap-16 lg:gap-24 relative">
+        
+        <!-- Left Column: The "Letter", VSL & Copy -->
+        <div class="flex-1 lg:py-8 lg:max-w-xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E5F0F2] text-[#2A6676] text-sm font-semibold tracking-wide mb-6">
+                <i data-lucide="sparkles" class="w-4 h-4"></i>
+                <span>Free Seller's Playbook</span>
+            </div>
+            
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-[1.1] tracking-tight mb-8 text-[#0D4F64]">
+                How to sell your home for the highest possible price in <span class="italic text-[#3B8697]">any</span> market.
+            </h1>
+            
+            <!-- VSL Video Section -->
+            <div class="w-full aspect-video bg-gray-900 rounded-2xl overflow-hidden shadow-2xl mb-8 relative group cursor-pointer border-[6px] border-white">
+                <img 
+                    src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" 
+                    alt="Video Thumbnail" 
+                    class="w-full h-full object-cover opacity-70 group-hover:opacity-50 transition-opacity duration-300"
+                >
+                <!-- Play Button Overlay -->
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="w-16 h-16 bg-[#3B8697] rounded-full flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform duration-300">
+                        <div class="w-0 h-0 border-t-8 border-t-transparent border-l-[14px] border-l-white border-b-8 border-b-transparent ml-1"></div>
+                    </div>
+                </div>
+                <!-- Lower Third Title -->
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-4 pt-12">
+                    <p class="text-white font-medium text-sm drop-shadow-md">
+                        ▶ Press play to hear our exact selling strategy
+                    </p>
+                </div>
+            </div>
+
+            <!-- Meet the Team Snippet -->
+            <div class="mb-12 bg-white rounded-3xl p-6 shadow-sm border border-[#E5F0F2] flex flex-col sm:flex-row items-center sm:items-start gap-6 text-center sm:text-left">
+                <div>
+                    <p class="font-bold text-[#0D4F64] text-xl">Hi, we're the Sedeno Team!</p>
+                    <p class="text-[#5C5C5C] text-base mt-2 leading-relaxed">
+                        We're your local experts dedicated to helping our community sell with confidence. Grab the free guide to see exactly how we do it.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Full Team Photo -->
+            <div class="mb-10 rounded-2xl overflow-hidden shadow-md border-[4px] border-white">
+                <img 
+                    src="https://drive.google.com/thumbnail?id=1fEVn2ZcAkw0T0Ej32s_vbXy74NVyUY6x&sz=w1000" 
+                    alt="The Sedeno Team Group Photo" 
+                    class="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-300"
+                >
+            </div>
+
+            <p class="text-xl md:text-2xl text-[#5C5C5C] leading-relaxed mb-8 font-medium">
+                Selling a home can be a daunting task. Where do I start? How much time and money do I need to invest to actually get it done?
+            </p>
+
+            <div class="space-y-6 text-lg text-[#4A4A4A] leading-relaxed">
+                <p>
+                    Right now, you’re probably staring at your living room wondering if you need to repaint that wall, trying to guess what your neighbor's place <em>actually</em> sold for, and stressing about whether you have to bake cookies for an open house.
+                </p>
+                <p>
+                    <strong>Here's the truth:</strong> Most people wing it when they sell their home. They put a sign in the yard, throw it on Zillow, and pray for the best. And most people leave thousands of dollars on the table because of it.
+                </p>
+                <p>
+                    As the Sedeno Team, we do things differently. We use omnichannel marketing, professional videography, and targeted social media campaigns to ensure your home captures the eye and emotion of the <em>right</em> buyers. 
+                </p>
+                <p>
+                    This guide is our exact process. No generic fluff. Just the step-by-step playbook on how we've helped dozens of sellers achieve top dollar for their homes.
+                </p>
+            </div>
+
+            <hr class="border-[#E5E0D8] my-10" />
+
+            <!-- What's Inside Section -->
+            <div>
+                <h3 class="text-2xl font-bold mb-6 flex items-center gap-3 text-[#0D4F64]">
+                    <i data-lucide="book-open" class="w-6 h-6 text-[#3B8697]"></i>
+                    Inside the free guide:
+                </h3>
+                <ul class="space-y-5">
+                    <li class="flex items-start gap-4">
+                        <div class="mt-1 bg-[#FDFBF7] border-2 border-[#3B8697] rounded-full p-0.5 shadow-sm">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-[#3B8697]"></i>
+                        </div>
+                        <span class="text-lg text-[#4A4A4A]">The "Storyboard" method to uncover and showcase your home's unique features.</span>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="mt-1 bg-[#FDFBF7] border-2 border-[#3B8697] rounded-full p-0.5 shadow-sm">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-[#3B8697]"></i>
+                        </div>
+                        <span class="text-lg text-[#4A4A4A]">Our 3-step staging checklist to create magic (without gutting your kitchen).</span>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="mt-1 bg-[#FDFBF7] border-2 border-[#3B8697] rounded-full p-0.5 shadow-sm">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-[#3B8697]"></i>
+                        </div>
+                        <span class="text-lg text-[#4A4A4A]">Why professional video & omnichannel marketing drastically beats just relying on the MLS.</span>
+                    </li>
+                    <li class="flex items-start gap-4">
+                        <div class="mt-1 bg-[#FDFBF7] border-2 border-[#3B8697] rounded-full p-0.5 shadow-sm">
+                            <i data-lucide="check-circle" class="w-4 h-4 text-[#3B8697]"></i>
+                        </div>
+                        <span class="text-lg text-[#4A4A4A]">BONUS: The insider's playbook to finding & financing your next dream home smoothly.</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Right Column: The Sticky Form -->
+        <div class="flex-1 lg:relative">
+            <div class="lg:sticky lg:top-12 w-full max-w-md mx-auto lg:ml-auto lg:mr-0">
+                
+                <!-- Form Card -->
+                <div class="bg-white rounded-3xl p-8 md:p-10 shadow-[0_20px_50px_-12px_rgba(13,79,100,0.1)] border border-[#E5F0F2] relative overflow-hidden">
+                    
+                    <!-- Decorative top bar -->
+                    <div class="absolute top-0 left-0 w-full h-2 bg-[#3B8697]"></div>
+
+                    <div class="mb-8">
+                        <h2 class="text-2xl font-bold mb-2 text-[#0D4F64]">Where should we send it?</h2>
+                        <p class="text-[#7A7061]">Drop your details below and get instant access to the PDF playbook.</p>
+                    </div>
+
+                    <form id="lead-form" class="space-y-5">
+                        
+                        <!-- Conversational Form Fields -->
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="space-y-1.5">
+                                <label for="first-name" class="text-sm font-semibold text-[#4A4A4A] ml-1">First name</label>
+                                <input
+                                    type="text"
+                                    id="first-name"
+                                    name="first_name"
+                                    required
+                                    placeholder="Jane"
+                                    class="w-full px-5 py-4 bg-[#FDFBF7] border border-[#E5E0D8] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#3B8697] focus:border-transparent transition-all placeholder:text-[#A8A39D] text-[#0D4F64]"
+                                >
+                            </div>
+                            <div class="space-y-1.5">
+                                <label for="last-name" class="text-sm font-semibold text-[#4A4A4A] ml-1">Last name</label>
+                                <input
+                                    type="text"
+                                    id="last-name"
+                                    name="last_name"
+                                    required
+                                    placeholder="Doe"
+                                    class="w-full px-5 py-4 bg-[#FDFBF7] border border-[#E5E0D8] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#3B8697] focus:border-transparent transition-all placeholder:text-[#A8A39D] text-[#0D4F64]"
+                                >
+                            </div>
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label for="email" class="text-sm font-semibold text-[#4A4A4A] ml-1">Your best email address</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                required
+                                placeholder="you@example.com"
+                                class="w-full px-5 py-4 bg-[#FDFBF7] border border-[#E5E0D8] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#3B8697] focus:border-transparent transition-all placeholder:text-[#A8A39D] text-[#0D4F64]"
+                            >
+                        </div>
+
+                        <div class="space-y-1.5">
+                            <label for="phone" class="text-sm font-semibold text-[#4A4A4A] flex items-center gap-2 ml-1">
+                                Cell phone number
+                                <span class="text-xs font-normal text-[#A8A39D] italic">(We'll text you the link too)</span>
+                            </label>
+                            <input
+                                type="tel"
+                                id="phone"
+                                name="phone"
+                                required
+                                placeholder="(555) 000-0000"
+                                class="w-full px-5 py-4 bg-[#FDFBF7] border border-[#E5E0D8] rounded-xl focus:outline-none focus:ring-2 focus:ring-[#3B8697] focus:border-transparent transition-all placeholder:text-[#A8A39D] text-[#0D4F64]"
+                            >
+                        </div>
+
+                        <button
+                            type="submit"
+                            id="submit-btn"
+                            class="w-full mt-4 bg-[#3B8697] hover:bg-[#2A6676] text-white font-bold text-lg py-4 px-8 rounded-xl transition-all duration-200 flex items-center justify-center gap-2 group transform hover:-translate-y-0.5 shadow-lg shadow-[#3B8697]/30"
+                        >
+                            <span id="btn-text" class="flex items-center gap-2">
+                                Send me the Free Guide
+                                <i data-lucide="arrow-right" class="w-5 h-5 group-hover:translate-x-1 transition-transform"></i>
+                            </span>
+                            <div id="btn-spinner" class="hidden w-6 h-6 border-2 border-white/30 border-t-white rounded-full animate-spin"></div>
+                        </button>
+                        
+                        <div class="flex items-start gap-2 mt-4 text-xs text-[#7A7061] text-center px-4">
+                            <i data-lucide="alert-circle" class="w-4 h-4 flex-shrink-0 mt-0.5"></i>
+                            <p>We respect your privacy. No spam, no annoying sales pitches. Just the guide.</p>
+                        </div>
+
+                    </form>
+                </div>
+
+                <!-- Fun little casual badge under form -->
+                <div class="mt-8 flex items-center justify-center gap-3 text-[#7A7061] text-sm">
+                    <img src="https://drive.google.com/thumbnail?id=1COJxvjqUCWUhMP5gGO9556onv-WxN2PW&sz=w200" alt="Sedeno Team Badge" class="h-6 w-auto object-contain drop-shadow-sm">
+                    <span>Brought to you by the Sedeno Team.</span>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- SUCCESS / BOOKING VIEW (Hidden by default) -->
+    <main id="success-view" class="hidden flex-1 w-full max-w-7xl mx-auto px-6 md:px-12 pb-20 animate-in fade-in slide-in-from-bottom-4 duration-500 mt-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <div class="inline-flex items-center justify-center w-16 h-16 bg-[#E5F0F2] rounded-full mb-6">
+                <i data-lucide="check-circle" class="w-8 h-8 text-[#3B8697]"></i>
+            </div>
+            <h1 class="text-4xl md:text-5xl font-extrabold text-[#0D4F64] mb-4 tracking-tight">Success! Your guide is on its way.</h1>
+            <p class="text-xl text-[#5C5C5C]">Check your inbox in the next 2 minutes. While you wait, let's talk about your next steps.</p>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-12 items-start bg-white rounded-3xl p-8 md:p-12 shadow-[0_20px_50px_-12px_rgba(13,79,100,0.1)] border border-[#E5F0F2]">
+            <!-- Left Side: Copy & Info -->
+            <div class="flex-1 space-y-6">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FDFBF7] border border-[#E5E0D8] text-[#7A7061] text-sm font-semibold tracking-wide mb-2">
+                    <i data-lucide="phone-call" class="w-4 h-4 text-[#3B8697]"></i>
+                    <span>Bonus Step</span>
+                </div>
+                <h2 class="text-3xl font-bold text-[#0D4F64] leading-tight">Schedule your no-obligation phone call with us.</h2>
+                <div class="space-y-4 text-[#4A4A4A] text-lg leading-relaxed">
+                    <p>Following all the steps in the selling process is crucial to getting your home sold for the best possible price.</p>
+                    <p>We know you may be overwhelmed with all the things you have to do and — <strong>WE ARE HERE TO HELP!</strong></p>
+                    <p>We have sold dozens of homes... and with this process, we can save you time and money by doing the right things in the <em>RIGHT ORDER</em> with your home.</p>
+                    <p>Using our proven system to sell your home will guarantee you the best possible price.</p>
+                </div>
+
+                <!-- NEW PHOTO -->
+                <div class="mt-8 rounded-2xl overflow-hidden shadow-md border-[4px] border-white">
+                    <img 
+                        src="https://drive.google.com/thumbnail?id=1BsirV14bH6_pfCT2rMXvzEr63Rbnnxt8&sz=w1000" 
+                        alt="Sedeno Team Consultation" 
+                        class="w-full h-auto object-cover hover:scale-[1.02] transition-transform duration-300"
+                    >
+                </div>
+
+                <div class="mt-8 pt-8 border-t border-[#E5F0F2] flex items-center gap-4">
+                    <div class="w-16 h-16 rounded-full bg-white border-2 border-[#E5F0F2] shadow-sm flex items-center justify-center p-2 flex-shrink-0">
+                        <img src="https://drive.google.com/thumbnail?id=1COJxvjqUCWUhMP5gGO9556onv-WxN2PW&sz=w500" alt="The Sedeno Team Logo" class="w-full h-full object-contain">
+                    </div>
+                    <div>
+                        <p class="font-bold text-[#0D4F64] text-lg">The Sedeno Team</p>
+                        <p class="text-[#7A7061]">eXp Realty RB-21841</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Side: Embedded Booking Widget -->
+            <div class="w-full lg:w-[500px] bg-white rounded-2xl shadow-sm border border-[#E5E0D8] overflow-hidden min-h-[500px]">
+                <iframe src="https://api.leadconnectorhq.com/widget/booking/g9UwPEtpW9yFQGqK0P87" style="width: 100%; border: none; overflow: hidden; min-height: 500px;" scrolling="no" id="msgsndr-calendar"></iframe>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Initialize Icons
+        lucide.createIcons();
+
+        // DOM Elements
+        const form = document.getElementById('lead-form');
+        const submitBtn = document.getElementById('submit-btn');
+        const btnText = document.getElementById('btn-text');
+        const btnSpinner = document.getElementById('btn-spinner');
+        
+        const landingView = document.getElementById('landing-view');
+        const successView = document.getElementById('success-view');
+
+        form.addEventListener('submit', async function(e) {
+            e.preventDefault();
+
+            // Set loading state
+            submitBtn.disabled = true;
+            submitBtn.classList.add('opacity-70', 'cursor-not-allowed');
+            submitBtn.classList.remove('hover:-translate-y-0.5', 'hover:bg-[#2A6676]');
+            
+            btnText.classList.add('hidden');
+            btnText.classList.remove('flex');
+            btnSpinner.classList.remove('hidden');
+
+            // 1. Gather form data
+            const payload = {
+                first_name: document.getElementById('first-name').value,
+                last_name: document.getElementById('last-name').value,
+                email: document.getElementById('email').value,
+                phone: document.getElementById('phone').value,
+                source: "Seller Guide Landing Page"
+            };
+
+            try {
+                // 2. SEND TO GO HIGH LEVEL OR FOLLOW UP BOSS
+                await fetch('https://services.leadconnectorhq.com/hooks/4oJUhuXGwoQJ8yeEons8/webhook-trigger/b9bdc38c-a566-4359-92ca-1a89c718d9a5', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify(payload)
+                });
+            } catch (error) {
+                console.error("Error sending lead:", error);
+                // We still proceed to the thank you page even if there's a network error 
+                // so the user experience isn't interrupted.
+            }
+
+            // 3. Switch Views to Success/Booking Page
+            landingView.classList.add('hidden');
+            landingView.classList.remove('flex', 'flex-col', 'lg:flex-row');
+            
+            successView.classList.remove('hidden');
+            successView.classList.add('flex', 'flex-col');
+            
+            // Load the GoHighLevel / LeadConnector calendar script
+            const script = document.createElement('script');
+            script.src = "https://link.msgsndr.com/js/embed.js";
+            script.async = true;
+            document.body.appendChild(script);
+
+            // Re-initialize icons for the newly visible view
+            lucide.createIcons();
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            
+            // Reset button state just in case
+            submitBtn.disabled = false;
+            submitBtn.classList.remove('opacity-70', 'cursor-not-allowed');
+            submitBtn.classList.add('hover:-translate-y-0.5', 'hover:bg-[#2A6676]');
+            btnText.classList.remove('hidden');
+            btnText.classList.add('flex');
+            btnSpinner.classList.add('hidden');
+        });
+    </script>
+</body>
+</html>
